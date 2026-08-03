@@ -1,0 +1,52 @@
+### ================================
+### BACKEND (Laravel)
+### ================================
+backend/vendor/
+backend/node_modules/
+backend/.env
+backend/.env.backup
+backend/.phpunit.result.cache
+backend/Homestead.json
+backend/Homestead.yaml
+backend/auth.json
+backend/npm-debug.log
+backend/yarn-error.log
+
+# Laravel storage & cache
+backend/storage/*.key
+backend/storage/app/*
+!backend/storage/app/public
+!backend/storage/app/.gitignore
+backend/storage/framework/cache/*
+!backend/storage/framework/cache/.gitignore
+backend/storage/framework/sessions/*
+!backend/storage/framework/sessions/.gitignore
+backend/storage/framework/views/*
+!backend/storage/framework/views/.gitignore
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/bootstrap/cache/*.php
+
+### ================================
+### FRONTEND (React)
+### ================================
+frontend-app/node_modules/
+frontend-app/build/
+frontend-app/.env
+frontend-app/.env.local
+frontend-app/.env.development.local
+frontend-app/.env.test.local
+frontend-app/.env.production.local
+frontend-app/npm-debug.log*
+frontend-app/yarn-debug.log*
+frontend-app/yarn-error.log*
+
+### ================================
+### UMUM (OS & Editor)
+### ================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.swp
